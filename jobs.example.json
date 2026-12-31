@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Junior Bookkeeper",
+    "company": "Example Ledger (fictional)",
+    "url": "https://example.com/jobs/1?utm_source=sample",
+    "description": "Fully remote worldwide. Support QuickBooks reconciliation and invoices. One year of experience preferred. Verify independent contractor eligibility.",
+    "location": "Worldwide",
+    "pay": "Not specified",
+    "published": ""
+  },
+  {
+    "title": "Accounts Receivable Assistant",
+    "company": "Example Freight (fictional)",
+    "url": "https://example.com/jobs/2",
+    "description": "Remote, US only. Excel and accounts receivable.",
+    "location": "US only"
+  }
+]

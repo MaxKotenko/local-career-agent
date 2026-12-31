@@ -1,0 +1,10 @@
+{
+  "name": "local-career-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first vacancy triage, deduplication and digest tool",
+  "engines": {"node": ">=24"},
+  "scripts": {"test": "node --test career-agent.test.mjs", "start": "node career-agent.mjs"},
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+*.sqlite
+*.sqlite-*
+.env
+profile.json
+jobs.json
+node_modules/

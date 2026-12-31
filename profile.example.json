@@ -1,0 +1,7 @@
+{
+  "country": "Example country",
+  "targetRoles": ["bookkeeper", "accounting assistant", "accounts receivable"],
+  "skills": ["quickbooks", "reconciliation", "invoices", "accounts receivable", "excel"],
+  "maxExperienceYears": 2,
+  "excludedPhrases": ["us only", "u.s. residents only", "must reside in the united states", "must be authorized to work in the us", "must have us work authorization"]
+}
